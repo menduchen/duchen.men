@@ -227,9 +227,9 @@ function (e, t, n) {
     n(5);
     var i = t.isLocal = !!window.isLocal;
     t.typekitId = "ujh8grk",
-        t.assetPath = "/assets/",
-        t.cdnPath = "/assets/",
-        t.videoCdnPath = "/assets/",
+        t.assetPath = "assets/",
+        t.cdnPath = "assets/",
+        t.videoCdnPath = "assets/",
         t.dataFloatType = null,
         t.renderTargetFloatType = null,
         t.useFloatPacking = null,
